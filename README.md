@@ -1,4 +1,5 @@
 # arduino-semaforo-Cpp
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/arduino-semaforo-Cpp)
 semaforo programmato tramite c++ di arduino
 - 6 led
   - 2 verdi
